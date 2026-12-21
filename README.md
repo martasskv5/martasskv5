@@ -15,7 +15,7 @@
 | Surface | Notes | Link |
 | :--- | :--- | :--- |
 | Portfolio | Static build / experiments | [martasskv5.github.io/mm-test](https://martasskv5.github.io/mm-test/index.html?noloading) |
-| Mail | Direct contact | [Admin@0z6sw.onmicrosoft.com](mailto:Admin@0z6sw.onmicrosoft.com) |
+| Mail | Direct contact | [martin@michalec.it](mailto:martin@michalec.it) |
 | Base | SPŠIT · Kysucké Nové Mesto | Slovakia |
 
 ## `03` // TELEMETRY
