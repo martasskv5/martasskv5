@@ -1,0 +1,42 @@
+name: Generate Dither Telemetry
+
+on:
+  schedule:
+    # Runs every day at 04:00 UTC
+    - cron: "0 4 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate-dither.ts"
+      - ".github/workflows/dither.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate SVGs
+        env:
+          USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || github.token }}
+        run: node .github/scripts/generate-dither.ts
+
+      - name: Publish SVGs to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ github.token }}
+          publish_branch: output
+          publish_dir: dist
+          force_orphan: true
+          commit_message: "chore: update dither telemetry SVGs"

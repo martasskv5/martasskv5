@@ -1,0 +1,18 @@
+# Generated SVG output (published to the `output` branch by Actions)
+dist/
+
+# Local environment & tokens
+.env
+.env.*
+*.local
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,80 +1,23 @@
 <div align="center">
 
-# 🌈 Welcome to Martin Michalec's Digital Universe! 🌈
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=FF6B35&width=435&lines=Hi!+I'm+Martin Michalec;Student;From+KNM, Slovakia;Welcome+to+my+GitHub!" alt="Typing SVG" />
+<img src="https://raw.githubusercontent.com/martasskv5/martasskv5/output/dither-banner.svg" alt="Martin Michalec — Bayer Dither Banner" width="100%" />
 
 </div>
 
-## 🎯 Current Quest: Trying to build better portfolio site
+## `01` // CURRENT FOCUS
 
-<div align="center">
+* **SOČ & Platform Engineering:** Building **StudentHost**—automated Debian Proxmox LXC provisioning, Angie reverse proxying, NetBird mesh networking, and Authentik/AD integration.
+* **Stack:** C# / ASP.NET Core (.NET 10), Angular, TypeScript, PostgreSQL, Python, Docker.
+* **Desktop & Lab:** CachyOS (`Hyprland` / `niri`), Proxmox VE, OPNsense, GitLab CI, Infisical.
 
-### 🛡️ My Arsenal of Skills
+## `02` // LINKS
 
-```
-🏹 Languages    ████████████████████████████████ 100%
-⚔️  Frameworks  ██████████████████████████████▒▒  90%
-🛠️  Tools       ████████████████████████████▒▒▒▒  85%
-🎨 Design       ██████████████████████▒▒▒▒▒▒▒▒▒▒  75%
-☕ Tea          ████████████████████████████████ 100%
-```
+| Surface | Notes | Link |
+| :--- | :--- | :--- |
+| Portfolio | Static build / experiments | [martasskv5.github.io/mm-test](https://martasskv5.github.io/mm-test/index.html?noloading) |
+| Mail | Direct contact | [Admin@0z6sw.onmicrosoft.com](mailto:Admin@0z6sw.onmicrosoft.com) |
+| Base | SPŠIT · Kysucké Nové Mesto | Slovakia |
 
-</div>
+## `03` // TELEMETRY
 
-## 🎨 What I'm Crafting
-
-```typescript
-interface Developer {
-  name: string;
-  role: string;
-  currentMission: string;
-  superPowers: string[];
-}
-
-const martasskv5: Developer = {
-  name: "Martin Michalec",
-  role: "Student",
-  currentMission: "Trying to build better portfolio site",
-  superPowers: [[![My Skills](https://skillicons.dev/icons?i=js,ts,angular,python,cs,docker,linux,ubuntu,figma,photoshop,illustrator,git,github,vscode,discord)](https://skillicons.dev)],
-}
-```
-
-## 🌟 Fun Adventures & Facts
-
-🎯 **Mission Control:** SPŠIT <br/>
-🌍 **Base Location:** KNM, Slovakia <br/>
-🚀 **Current Project:** Trying to build better portfolio site <br/>
-🧠 **Learning Mode:** [![My Skills](https://skillicons.dev/icons?i=js,ts,angular,python,cs,docker,linux,ubuntu,figma,photoshop,illustrator,git,github,vscode,discord)](https://skillicons.dev) <br/>
-
-## 📡 Communication Channels
-
-<div align="center">
-
-| Channel | Status | Link |
-|---------|--------|------|
-| 🌐 Portfolio | 🟢 Online | [Visit](https://martasskv5.github.io/mm-test/index.html?noloading) |
-| 📧 Email | 🟢 Active | [Send Message](mailto:Admin@0z6sw.onmicrosoft.com) |
-| 💼 Company | 🟢 Working | SPŠIT |
-
-</div>
-
-## 🎮 Achievement Board
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=martasskv5&theme=radical&show_icons=true&hide_border=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=martasskv5&theme=radical&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### 🌟 "The best way to predict the future is to create it!" 🌟
-
-*Thanks for joining my digital adventure! Let's build something amazing together! 🚀*
-
-</div>
+<img src="https://raw.githubusercontent.com/martasskv5/martasskv5/output/dither-telemetry.svg" alt="Bayer-dithered GitHub telemetry" width="100%" />
