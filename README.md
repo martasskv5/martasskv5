@@ -14,7 +14,7 @@
 
 | Surface | Notes | Link |
 | :--- | :--- | :--- |
-| Portfolio | Static build / experiments | [martasskv5.github.io/mm-test](https://martasskv5.github.io/mm-test/index.html?noloading) |
+| Portfolio | Static build / experiments | [michalec.it](https://michalec.it) |
 | Mail | Direct contact | [martin@michalec.it](mailto:martin@michalec.it) |
 | Base | SPŠIT · Kysucké Nové Mesto | Slovakia |
 
