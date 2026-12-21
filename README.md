@@ -6,7 +6,7 @@
 
 ## `01` // CURRENT FOCUS
 
-* **SOČ & Platform Engineering:** Building **StudentHost**—automated Debian Proxmox LXC provisioning, Angie reverse proxying, NetBird mesh networking, and Authentik/AD integration.
+* **SOČ & Platform Engineering:** Building [**StudentHost**](https://soc.michalec.it)—automated Debian Proxmox LXC provisioning, Angie reverse proxying, NetBird mesh networking, and Authentik/AD integration.
 * **Stack:** C# / ASP.NET Core (.NET 10), Angular, TypeScript, PostgreSQL, Python, Docker.
 * **Desktop & Lab:** CachyOS (`Hyprland` / `niri`), Proxmox VE, OPNsense, GitLab CI, Infisical.
 
